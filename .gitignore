@@ -1,0 +1,34 @@
+# Enviroments and secrets
+.env
+secrets.env
+
+# Go compiled binaries
+*.exe
+*.out
+*.test
+
+# Go build output
+/bin/
+/build/
+/dist/
+
+# Generated files and temporary data
+tmp/
+*.log
+
+# Generated PowerShell files
+*.ps1
+
+# Batch files and JSON outputs
+*batch*.json
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Output files
+output/*
+!output/.gitkeep

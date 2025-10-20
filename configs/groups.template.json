@@ -1,0 +1,92 @@
+{
+  "mappings": {
+    "teknisk": {
+      "description": "Technical positions - developers, IT support, etc.",
+      "groups": [
+        {
+          "id": "tech-team-group-id",
+          "name": "Tekniker",
+          "type": "security"
+        },
+        {
+          "id": "tech-distribution-list-id", 
+          "name": "Teknisk",
+          "type": "distribution"
+        }
+      ]
+    },
+    "redaksjon": {
+      "description": "Editorial positions - journalists, editors, content creators",
+      "groups": [
+        {
+          "id": "editorial-team-group-id",
+          "name": "Redaksjon",
+          "type": "security"
+        },
+        {
+          "id": "editorial-distribution-list-id",
+          "name": "Redaksjon Distribution",
+          "type": "distribution"
+        }
+      ]
+    },
+    "økonomi": {
+      "description": "Finance and administrative positions",
+      "groups": [
+        {
+          "id": "finance-team-group-id",
+          "name": "Økonomi",
+          "type": "security"
+        },
+        {
+          "id": "finance-distribution-list-id",
+          "name": "Økonomi Distribution",
+          "type": "distribution"
+        }
+      ]
+    },
+    "markedsføring": {
+      "description": "Marketing and promotion positions",
+      "groups": [
+        {
+          "id": "marketing-team-group-id",
+          "name": "Markedsføring",
+          "type": "security"
+        },
+        {
+          "id": "marketing-distribution-list-id",
+          "name": "Markedsføring Distribution",
+          "type": "distribution"
+        }
+      ]
+    },
+    "alle": {
+      "description": "All employees - universal groups",
+      "groups": [
+        {
+          "id": "all-employees-group-id",
+          "name": "Alle Ansatte",
+          "type": "security"
+        },
+        {
+          "id": "company-wide-distribution-id",
+          "name": "Hele Selskapet",
+          "type": "distribution"
+        }
+      ]
+    }
+  },
+  "default_groups": [
+    {
+      "id": "b325651d-a0a8-4ba8-b501-c5fa8fa74a58",
+      "name": "SmintAktive",
+      "type": "Security"
+    },
+    {
+      "id": "4b7f90b2-2ead-4204-9dd1-89cdb5490170",
+      "name": "Studentmediene",
+      "type": "Microsoft 365"
+    }
+  ]
+}
+

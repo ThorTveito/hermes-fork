@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "Example Position": {
+      "description": "Example position mapping - replace with your organization's positions",
+      "groups": [
+        {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "name": "Example Group",
+          "type": "Microsoft 365"
+        }
+      ]
+    }
+  },
+  "default_groups": [
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "name": "Default Group",
+      "type": "Microsoft 365"
+    }
+  ]
+}
+
