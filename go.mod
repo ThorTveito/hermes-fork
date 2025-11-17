@@ -7,7 +7,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/microsoft/kiota-authentication-azure-go v1.3.1
 	github.com/microsoftgraph/msgraph-sdk-go v1.86.0
-	golang.org/x/text v0.29.0
+	golang.org/x/text v0.31.0
 )
 
 require (
